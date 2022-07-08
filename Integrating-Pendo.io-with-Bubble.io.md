@@ -14,6 +14,8 @@ In the first version, I just set the the visitor id to the DOM element window.bu
 If you cut and paste this, remember to replace <API Key> with your Pendo API key.
 Note, you can check if everything is wired up correctly by going to a Bubble.io page, and calling pendo.validateInstall() in Chrome, Developer Tools, Console. See Verifying Your Install section in [Developer's Guide to Installing the Pendo Snippet](https://support.pendo.io/hc/en-us/articles/360046272771-Developer-s-Guide-To-Installing-the-Pendo-Snippet) for more details.
 
+![image](https://user-images.githubusercontent.com/11378702/178038573-d8d55c99-816f-498b-8648-c744273c3546.png)
+
 `<script>`
 `(function(apiKey){`
     `(function(p,e,n,d,o){var v,w,x,y,z;o=p[d]=p[d]||{};o._q=o._q||[];`
@@ -40,7 +42,18 @@ Note, you can check if everything is wired up correctly by going to a Bubble.io 
 
 ### Version 2 - Dynamic Insert of Current User
 In this version, I replaced the session id with the Current User's Unique Id and email to the Current User's Email 
+
 ![image](https://user-images.githubusercontent.com/11378702/178038109-b7da71b8-4173-4bf2-9d98-f98cb6f2d5a4.png)
 
-Note that you have to add single commaa around any value you are inserting using Dynamic Insert.
+Notes
+* Every visitor get as Current User's Unqiue Id value, even if they don't log in. 
+* you have to add single commaa around any value you are inserting using Dynamic Insert.
+
+## Adding ID attributes for Tagging Features
+When you want to track clicks on particular elements (called Features in Pendo), for stability I recommend you tag by an ID attribute added to an element for this purpose, versus Pendo trying to identity elements based on other attributes (like text). 
+
+### Enable ID attributes in Bubble.io
+This has to be enabled first under App Settings
+
+![image](https://user-images.githubusercontent.com/11378702/178039407-b85398b4-c08b-4efa-adb2-1d40de0f98e5.png)
 
