@@ -14,7 +14,7 @@ Also add an Resuable component Custom Event that the page can call to tell the c
 This workflow should clear the event boolean, and possibly reset other data related to the event.
 
 ## Containing Page
-On the page which needs to react to the component even add a **Do when condition is true workflow** 
+On the page which needs to react to the component's event add a **Do when condition is true workflow** 
 
 ![image](https://user-images.githubusercontent.com/11378702/178043354-b5dbc96a-da04-47c1-92e4-0a7b1922ebb2.png)
 
