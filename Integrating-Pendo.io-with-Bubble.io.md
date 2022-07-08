@@ -53,7 +53,19 @@ Notes
 When you want to track clicks on particular elements (called Features in Pendo), for stability I recommend you tag by an ID attribute added to an element for this purpose, versus Pendo trying to identity elements based on other attributes (like text). 
 
 ### Enable ID attributes in Bubble.io
-This has to be enabled first under App Settings
+This has to be enabled first under App Settings - Expose the option to add an ID attribute to HTML Elements
 
 ![image](https://user-images.githubusercontent.com/11378702/178039407-b85398b4-c08b-4efa-adb2-1d40de0f98e5.png)
+
+### Add ID attribute to target element
+Once enabled, you can set an ID attribute for an element you want to target as a feature in Pendo
+It's at the very bottom of Appearance tab when viewing an element's properties.
+
+![image](https://user-images.githubusercontent.com/11378702/178039768-935c985d-7e3e-4cbc-bdbe-59aa3f3e8fc4.png)
+
+### Tagging in Pendo
+Use the ID attribute when tagging a feature in Pendo
+
+![image](https://user-images.githubusercontent.com/11378702/178040052-6bae4833-c33f-4d40-b075-d1b42177436d.png)
+
 
